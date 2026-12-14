@@ -1,6 +1,6 @@
 {
   "name": "@tidecloak/nextjs",
-  "version": "0.14.50",
+  "version": "0.14.46",
   "description": "TideCloak nextjs SDK",
   "exports": {
     ".": {
@@ -54,9 +54,9 @@
     "prepare": "npm run build"
   },
   "dependencies": {
-    "@tidecloak/js": "^0.14.50",
-    "@tidecloak/react": "^0.14.50",
-    "@tidecloak/verify": "^0.14.50"
+    "@tidecloak/js": "^0.14.46",
+    "@tidecloak/react": "^0.14.46",
+    "@tidecloak/verify": "^0.14.33"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
